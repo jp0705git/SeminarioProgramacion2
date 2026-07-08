@@ -1,5 +1,8 @@
 //se crea variable
 const imprimirA = document.getElementById('imprimirA');
-const escritoB = localStorage.getItem('escritoB');
 
-imprimirA.innerHTML=`Esto es lo que usted escribió: ${escritoB}`
+
+const numproducts = localStorage.getItem('numproducts');
+const total = localStorage.getItem('total');
+
+imprimirA.innerHTML=`Has comprado ${numproducts} productos. Total a pagar: $${total}`
