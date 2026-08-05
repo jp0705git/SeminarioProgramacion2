@@ -1,0 +1,8 @@
+*{box-size:border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white hsl(124, 47%, 97%);
+    color: black;
+}

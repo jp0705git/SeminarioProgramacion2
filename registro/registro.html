@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Operaciones</title>
+    <script src=""></script>></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>Registro de operaciones</h1>
+
+        <p>Agrega un nombre y un valor.</p>
+
+        <label>Nombre</label>
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Ejemplo: Producto A">
+
+        <label>Valor</label>
+        <input
+            type="number"
+            id="valor"
+            placeholder="Ejemplo: 25000">
+
+        <button id="btnAgregar">
+            Agregar
+        </button>
+
+        <hr>
+
+        <div class="lista" id="lista"></div>
+
+        <h2>Total: $<span id="total">0</span></h2>
+
+        <button id="btnReiniciar" class="reiniciar">
+            Reiniciar
+        </button>
+
+    </div>
+
+    
+
+</body>
+</html>
