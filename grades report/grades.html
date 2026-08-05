@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="grades2.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Student Manager</h1>
+
+    <div class="section">
+        <h2>Search Student</h2>
+
+        <input type="text" id="searchName" placeholder="Student name">
+
+        <button onclick="searchStudent()">
+            Search
+        </button>
+    </div>
+
+    <div class="section">
+        <h2>Add Student</h2>
+
+        <input type="text" id="newName" placeholder="Student name">
+
+        <input type="number" id="newGrade"
+               placeholder="Grade"
+               min="0"
+               max="10"
+               step="0.1">
+
+        <button onclick="addStudent()">
+            Add Student
+        </button>
+    </div>
+
+    <div class="section">
+        <h2>Update Grade</h2>
+
+        <input type="text" id="updateName"
+               placeholder="Student name">
+
+        <input type="number" id="updateGrade"
+               placeholder="New grade"
+               min="0"
+               max="10"
+               step="0.1">
+
+        <button onclick="updateStudent()">
+            Update Grade
+        </button>
+    </div>
+
+    <div class="section">
+        <h2>Students</h2>
+
+        <ul id="studentList"></ul>
+    </div>
+
+</div>
+
+
+
+</body>
+</html>
